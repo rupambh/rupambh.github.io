@@ -5,7 +5,7 @@ draft: false
 hidemeta: true
 ---
 
-A verified catalog of my **referee service, departmental governance appointments, and conference leadership activities** (2018–2026). All 48 verified review rounds across 41 distinct manuscripts and 27 international journals are certified on [Web of Science (ResearcherID: ISS-5028-2023)](https://www.webofscience.com/wos/author/record/ISS-5028-2023).
+A verified catalog of my **referee service, departmental governance appointments, and conference leadership activities** (2018–2026). All 49 verified review rounds across 42 distinct manuscripts and 27 international journals are certified on [Web of Science (ResearcherID: ISS-5028-2023)](https://www.webofscience.com/wos/author/record/ISS-5028-2023).
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 20px 0 30px 0;">
   <div style="background: var(--entry); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; text-align: center;">
@@ -13,11 +13,11 @@ A verified catalog of my **referee service, departmental governance appointments
     <div style="font-size: 0.85em; color: var(--secondary); margin-top: 4px; font-weight: 600;">Peer-Reviewed Journals</div>
   </div>
   <div style="background: var(--entry); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; text-align: center;">
-    <div style="font-size: 1.8em; font-weight: bold; color: var(--accent-teal); line-height: 1.2;">41</div>
+    <div style="font-size: 1.8em; font-weight: bold; color: var(--accent-teal); line-height: 1.2;">42</div>
     <div style="font-size: 0.85em; color: var(--secondary); margin-top: 4px; font-weight: 600;">Manuscripts Refereed</div>
   </div>
   <div style="background: var(--entry); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; text-align: center;">
-    <div style="font-size: 1.8em; font-weight: bold; color: var(--accent-teal); line-height: 1.2;">48</div>
+    <div style="font-size: 1.8em; font-weight: bold; color: var(--accent-teal); line-height: 1.2;">49</div>
     <div style="font-size: 0.85em; color: var(--secondary); margin-top: 4px; font-weight: 600;">Verified Review Rounds</div>
   </div>
   <div style="background: var(--entry); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; text-align: center;">
@@ -67,7 +67,25 @@ A verified catalog of my **referee service, departmental governance appointments
 
 <ul id="masterJournalList" style="margin-top: 15px; margin-bottom: 45px;">
 
-  <!-- 1. Discover Applied Sciences (2025–2026) -->
+  <!-- 1. Scientific Reports (2026) -->
+  <li class="journal-entry" data-domain="interdisciplinary" data-last-reviewed="2026-12-02" data-search="scientific reports springer nature sepsis survival prediction deepsurv transformer multi-omics canonical correlation analysis federated learning cox regression fdr external validation gse65682 gse54514 machine learning record linkage brazilian health databases lightgbm public health informatics sus trauma cidacs-rl explainable machine learning hpv genotyping cin2 cervical intraepithelial neoplasia random forest shap 2026" style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border);">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
+      <span class="journal-title" style="font-size: 1.1em; font-weight: bold; color: var(--accent-teal);">Scientific Reports</span>
+      <span style="font-size: 0.82em; color: var(--secondary); background: var(--border); padding: 2px 8px; border-radius: 4px; font-weight: 600;">3 Manuscripts • 2026</span>
+    </div>
+    <div style="font-size: 0.88em; color: var(--secondary); margin: 4px 0;">
+      🏛️ <strong>Publisher:</strong> Springer Nature &nbsp;•&nbsp; 🔬 <strong>Domain:</strong> Interdisciplinary & Economics
+    </div>
+    <div style="font-size: 0.9em; color: var(--primary); line-height: 1.45;">
+      <em>Topics & Methodology Refereed:</em> (1) Multi-stage precision-medicine survival modeling combining synthetic multi-omics canonical correlation analysis, federated DeepSurv and Transformer-DeepSurv architectures, and transcriptomic Cox-FDR biomarker discovery across cross-platform sepsis cohorts, auditing pre-cross-validation selection leakage, longitudinal sample pseudo-replication, and external transportability (2026); (2) Supervised and explainable machine learning classifiers (Random Forest, XGBoost, SVM, kNN) with TreeSHAP and co-occurrence networks for 24-month progression risk prediction from low-grade dysplasia to high-grade cervical intraepithelial neoplasia (CIN2+) in longitudinal HPV genotyping cohorts (2026); (3) Supervised machine learning pipelines based on LightGBM for non-deterministic health record linkage across Brazilian Unified Health System (SUS) administrative databases without unique identifiers (2026).
+    </div>
+    <div style="margin-top: 6px;">
+      <a href="https://www.nature.com/srep/" target="_blank" style="font-size: 0.84em; font-weight: bold; margin-right: 14px;">📖 Journal Profile ↗</a>
+      <a href="https://www.webofscience.com/wos/author/record/ISS-5028-2023" target="_blank" style="font-size: 0.84em; font-weight: bold;">✅ Web of Science Certified</a>
+    </div>
+  </li>
+
+  <!-- 2. Discover Applied Sciences (2025–2026) -->
   <li class="journal-entry" data-domain="interdisciplinary" data-last-reviewed="2026-12-01" data-search="discover applied sciences springer nature bayesian logistic regression clinical data applied machine learning omics multi-omics dataset diversity ancestry batch effects reproducibility revision round 2 combat ratio scaling mofa external validation 2025 2026" style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border);">
     <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
       <span class="journal-title" style="font-size: 1.1em; font-weight: bold; color: var(--accent-teal);">Discover Applied Sciences</span>
@@ -85,7 +103,7 @@ A verified catalog of my **referee service, departmental governance appointments
     </div>
   </li>
 
-  <!-- 2. Discover Artificial Intelligence (2026) -->
+  <!-- 3. Discover Artificial Intelligence (2026) -->
   <li class="journal-entry" data-domain="interdisciplinary" data-last-reviewed="2026-11-13" data-search="discover artificial intelligence springer nature factorial cohort selection electronic health records ehr mortality prediction probability calibration algorithmic fairness demographic parity equality of opportunity equalized odds logistic regression random forest gradient boosting 2026" style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border);">
     <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
       <span class="journal-title" style="font-size: 1.1em; font-weight: bold; color: var(--accent-teal);">Discover Artificial Intelligence</span>
@@ -99,24 +117,6 @@ A verified catalog of my **referee service, departmental governance appointments
     </div>
     <div style="margin-top: 6px;">
       <a href="https://link.springer.com/journal/44163" target="_blank" style="font-size: 0.84em; font-weight: bold; margin-right: 14px;">📖 Journal Profile ↗</a>
-      <a href="https://www.webofscience.com/wos/author/record/ISS-5028-2023" target="_blank" style="font-size: 0.84em; font-weight: bold;">✅ Web of Science Certified</a>
-    </div>
-  </li>
-
-  <!-- 3. Scientific Reports (2026) -->
-  <li class="journal-entry" data-domain="interdisciplinary" data-last-reviewed="2026-11-04" data-search="scientific reports springer nature machine learning record linkage brazilian health databases lightgbm public health informatics sus trauma cidacs-rl explainable machine learning hpv genotyping cin2 cervical intraepithelial neoplasia random forest shap 2026" style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border);">
-    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
-      <span class="journal-title" style="font-size: 1.1em; font-weight: bold; color: var(--accent-teal);">Scientific Reports</span>
-      <span style="font-size: 0.82em; color: var(--secondary); background: var(--border); padding: 2px 8px; border-radius: 4px; font-weight: 600;">2 Manuscripts • 2026</span>
-    </div>
-    <div style="font-size: 0.88em; color: var(--secondary); margin: 4px 0;">
-      🏛️ <strong>Publisher:</strong> Springer Nature &nbsp;•&nbsp; 🔬 <strong>Domain:</strong> Interdisciplinary & Economics
-    </div>
-    <div style="font-size: 0.9em; color: var(--primary); line-height: 1.45;">
-      <em>Topics & Methodology Refereed:</em> (1) Supervised and explainable machine learning classifiers (Random Forest, XGBoost, SVM, kNN) with TreeSHAP and co-occurrence networks for 24-month progression risk prediction from low-grade dysplasia to high-grade cervical intraepithelial neoplasia (CIN2+) in longitudinal HPV genotyping cohorts (2026); (2) Supervised machine learning pipelines based on LightGBM for non-deterministic health record linkage across Brazilian Unified Health System (SUS) administrative databases without unique identifiers (2026).
-    </div>
-    <div style="margin-top: 6px;">
-      <a href="https://www.nature.com/srep/" target="_blank" style="font-size: 0.84em; font-weight: bold; margin-right: 14px;">📖 Journal Profile ↗</a>
       <a href="https://www.webofscience.com/wos/author/record/ISS-5028-2023" target="_blank" style="font-size: 0.84em; font-weight: bold;">✅ Web of Science Certified</a>
     </div>
   </li>
